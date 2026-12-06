@@ -1,11 +1,11 @@
 ## Summary
-*Weapons* are the main part of one's equipment, one of the primary aspects of gameplay in _[Rise of the Dead](https://www.roblox.com/games/141084271/Rise-of-the-Dead)_. They come in various tiers and types, used both by Players and NPCs in-game. Weapons have different functional as well, but every *Gun* is important as any other when it comes to *Levels*:
+**Weapons** are the main part of one's equipment, one of the primary aspects of gameplay in _[Rise of the Dead](https://www.roblox.com/games/141084271/Rise-of-the-Dead)_. They come in various tiers and types, used both by Players and NPCs in-game. Weapons have different functional as well, but every **Gun** is important as any other when it comes to **Levels**:
 
 
-Each Gun has it's own *Level* system and *Levels* that can be upgraded by earning *XP* (Short for Experience); Defeating Enemies while actively using a Gun, starting from regular Zombies and all the way to Extreme Bosses, will earn the Player *XP*, if a *Gun* has enough XP — it will level up. When leveling up a Gun for the first time, Player will have their *Mastery Level* go up as well. However, it means that Leveling up the same kind of Gun will not repeatedly give the Player new Mastery Levels, resulting in just the Gun itself Leveling up with it's *PreModDamage*.
+Each Gun has it's own Level system and Levels that can be upgraded by earning **XP** (Short for Experience); Defeating Enemies while actively using a Gun, starting from regular Zombies and all the way to Extreme Bosses, will earn the Player XP, if a Gun has enough XP — it will level up. When leveling up a Gun for the first time, Player will have their *Mastery Level* go up as well. However, it means that Leveling up the same kind of Gun will not repeatedly give the Player new Mastery Levels, resulting in just the Gun itself Leveling up with it's **PreModDamage**.
 
 
-Each Weapon type have their own respectful *Mods* that can affect many different aspects of a Weapon by a lot. Weapons can also be customized by a Player to their own liking by color, patterns, material, texture, transparency, part offset and part scale. Different customizing options unlock by Weapon's condition that is rated from: 1, the worst condition, to 0, the best condition. See here to know more about Weapon *Polishing*
+Each Weapon type have their own respectful **Mods** that can affect many different aspects of a Weapon by a lot. Weapons can also be customized by a Player to their own liking by color, patterns, material, texture, transparency, part offset and part scale. Different customizing options unlock by Weapon's condition that is rated from: 1, the worst condition, to 0, the best condition. See here to know more about Weapon **Polishing**
 
 <details>
 <summary>Click to read Terminology</summary>
@@ -102,8 +102,12 @@ Template: "**Statistics**" — "Description of Statistics"
 
 <img width="780" height="142" alt="image" src="https://github.com/user-attachments/assets/43428a95-edad-4784-89d6-b95a631db4b3" /> -melee hyperlink TBA
 
-## Funni facts
+## Additional Facts (pls move to the veri end ok)
 
-1. Every weapon has it's own different statistics
-2. TBA 
- 
+1. Every weapon has it's own different statistics;
+2. Weapon condition can be just a 1 or 0;
+3. The only unobtainable weapon is the *Inquisitor's Sword*, a game-tester exclusive weapon;
+4. The higher the tier of the weapon, the more XP it gains from kills;
+5. Tier 5 is the highest tier currently in game;
+6. You can buy Weapon blueprints or even pre-crafted Weapons from the RAT Shops;
+7. TBA
