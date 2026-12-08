@@ -5,7 +5,7 @@ Welcome to the _[Rise of the Dead](https://www.roblox.com/games/141084271/Rise-o
 
 [Rise of the Dead](https://www.roblox.com/games/141084271/Rise-of-the-Dead) is a Roblox MMORPG developed by MXKhronos. It includes a variety of weapons(hyper), skills(hyper), enemies(hyper), missions(hyper), and gamemodes(hyper). The player must explore an apocalyptic world plagued by a parasitic virus to help survivors and loot for resources(hyper) to obtain and modify equipment to defend against zombies(hyper) who are evolving with special abilities and factions(hyper) that are fighting for survival with other players.
 
->The Bandits are preying on the weak, the RATs are trying to capitalize with the virus outbreak going on, some Humans go Rogue that need to be suppressed, find out BioX' and Cultists' plans. Go on Raids, Survivals and even against various Bosses or maybe Co-ops with a squad. Craft, build and research in order to upgrade your equipment to kill even more zombies!
+>The Bandits are preying on the weak, the RATs are capitalizing on the virus outbreak, Humans go Rogue and need to be suppressed, find out BioX' and Cultists' plans. Go on Raids, Survivals and even against various Bosses or maybe Co-ops with a squad. Craft, build and research in order to upgrade your equipment to kill even more zombies!
 
 ## Navigation
 More TBA
