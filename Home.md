@@ -10,9 +10,9 @@ Welcome to the _[Rise of the Dead](https://www.roblox.com/games/141084271/Rise-o
 ## Navigation
 More TBA
 Placeholders:
-- Features
+- [Features](https://github.com/Z7Levels/RiseOfTheDead/wiki/Features)
 - [Weapons](https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons)
-- Commodities
+- Items
 - Enemies
 - Modules / Mods
 - Missions
