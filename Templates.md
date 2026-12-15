@@ -401,3 +401,95 @@ Description
 </tbody>
 </table>
 
+<!-- Weapons collapse differnet test -->
+
+<details>
+<summary><b>Weapons</b> <sub>(Click to Expand / Collapse)</sub></summary>
+<br>
+
+<table width="100%">
+<tbody>
+<!-- HIT-SCANS GROUP -->
+<tr>
+<th rowspan="6" align="center" valign="middle">Hit-scans</th>
+<th align="center">Pistols</th>
+<td align="center">
+<a href="LINK">P250</a> • <a href="LINK">CZ75-Auto</a> • <a href="LINK">Tec-9</a> • <a href="LINK">M9 Legacy</a> • <a href="LINK">Dual P250</a> • <a href="LINK">Revolver 454</a> • <a href="LINK">Desert Eagle</a>
+</td>
+</tr>
+<tr>
+<th align="center">Shotguns</th>
+<td align="center">
+<a href="LINK">XM1014</a> • <a href="LINK">Sawed-Off</a> • <a href="LINK">Mariner 590</a> • <a href="LINK">Rusty 48</a> • <a href="LINK">Rechamber 1216</a>
+</td>
+</tr>
+<tr>
+<th align="center">Submachine Guns</th>
+<td align="center">
+<a href="LINK">MP5</a> • <a href="LINK">MP7</a> • <a href="LINK">CZ-Scorpion EVO 3</a> • <a href="LINK">Vector X</a> • <a href="LINK">Dual Uzi</a>
+</td>
+</tr>
+<tr>
+<th align="center">Rifles</th>
+<td align="center">
+<a href="LINK">M4A4</a> • <a href="LINK">AK-47</a> • <a href="LINK">FN FAL</a> • <a href="LINK">SR-308</a>
+</td>
+</tr>
+<tr>
+<th align="center">Snipers</th>
+<td align="center">
+<a href="LINK">AWP</a> • <a href="LINK">Rec-21</a> • <a href="LINK">Grand Garand</a>
+</td>
+</tr>
+<tr>
+<th align="center">Heavy Machine Guns</th>
+<td align="center">
+<a href="LINK">Minigun</a> • <a href="LINK">Desolator Heavy</a>
+</td>
+</tr>
+
+<!-- LAUNCHERS GROUP -->
+<tr>
+<th rowspan="3" align="center" valign="middle">Launchers</th>
+<th align="center">Pyrotechnics</th>
+<td align="center">
+<a href="LINK">Flamethrower</a>
+</td>
+</tr>
+<tr>
+<th align="center">Explosives</th>
+<td align="center">
+<a href="LINK">Grenade Launcher</a> • <a href="LINK">AT4 Rocket Launcher</a>
+</td>
+</tr>
+<tr>
+<th align="center">Bows</th>
+<td align="center">
+<a href="LINK">Tactical Bow</a> • <a href="LINK">Arelshift Cross</a>
+</td>
+</tr>
+
+<!-- MELEES GROUP -->
+<tr>
+<th rowspan="3" align="center" valign="middle">Melees</th>
+<th align="center">Edged</th>
+<td align="center">
+<a href="LINK">Survival Knife</a> • <a href="LINK">Machete</a> • <a href="LINK">Fire Axe</a> • <a href="LINK">Chainsaw</a> • <a href="LINK">Jack's Scythe</a> • <a href="LINK">The Inquisitor's Sword</a> • <a href="LINK">Keytar</a> • <a href="LINK">Ice Picks</a>
+</td>
+</tr>
+<tr>
+<th align="center">Blunt</th>
+<td align="center">
+<a href="LINK">Crowbar</a> • <a href="LINK">Spiked Bat</a> • <a href="LINK">Sledgehammer</a> • <a href="LINK">Shovel</a> • <a href="LINK">Naughty Cane</a>
+</td>
+</tr>
+<tr>
+<th align="center">Pointed</th>
+<td align="center">
+<a href="LINK">Pickaxe</a> • <a href="LINK">Broom Spear</a> • <a href="LINK">Boomerang</a>
+</td>
+</tr>
+</tbody>
+</table>
+
+</details>
