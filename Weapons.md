@@ -107,7 +107,7 @@ Template: "**Statistics**" — "Description of Statistics"
 </table>
 
 <!-- Weap collaps -->
-<table width="100%">
+<blockquote width="100%">
 <tbody>
 <tr>
 <td>
@@ -204,7 +204,7 @@ Template: "**Statistics**" — "Description of Statistics"
 </td>
 </tr>
 </tbody>
-</table>
+</blockquote>
 
 
 ## Pistols
