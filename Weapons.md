@@ -80,7 +80,7 @@ Template: "**Statistics**" — "Description of Statistics"
 
 </details>
 
-## Navigation
+## Weapons
 
 <table width="100%">
 <thead>
