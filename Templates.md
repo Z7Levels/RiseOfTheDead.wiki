@@ -246,5 +246,32 @@ Description
 </tbody>
 </table>
 
+<!-- Contents -->
+<table width="260">
+<thead>
+<tr>
+<th align="left">☰ Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<details open>
+<summary><b>Show / Hide Sections</b></summary>
+
+1. [Features](https://github.com/Z7Levels/RiseOfTheDead/wiki/Features)
+2. [Weapons](https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons)
+3. Items
+4. Enemies
+5. Modules
+6. Missions
+7. Secrets
+8. Community Guides
+
+</details>
+</td>
+</tr>
+</tbody>
+</table>
 
 
