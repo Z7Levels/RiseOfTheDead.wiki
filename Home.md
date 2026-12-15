@@ -8,13 +8,36 @@ Welcome to the _[Rise of the Dead](https://www.roblox.com/games/141084271/Rise-o
 >The Bandits are preying on the weak, the RATs are capitalizing on the virus outbreak, and Humans that go Rouge need to be suppressed. Find out BioX' and Cultists' plans, go on Raids, Survivals and even against various Bosses or maybe Co-ops with a squad. Craft, build and research in order to upgrade your equipment to kill even more zombies!
 
 ## Navigation
-More TBA
-Placeholders:
-- [Features](https://github.com/Z7Levels/RiseOfTheDead/wiki/Features)
-- [Weapons](https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons)
-- Items
-- Enemies
-- Modules / Mods
-- Missions
-- Secrets
-- Community Guides
+
+### Sidebar
+The sidebar is referring to the long menu on the right of the computer screen or on the very bottom of the phone screen. On the sidebar, there are pages under the "Explore" section. These pages redirect you to various main pages of game's content. It contains some useful links and information about the wiki in general rather than a specific page. The ones that you will most likely be using are:
+
+<table width="260">
+<thead>
+<tr>
+<th align="left">☰ Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<details open>
+<summary><b>Show / Hide Sections</b></summary>
+
+1. [Features](https://github.com/Z7Levels/RiseOfTheDead/wiki/Features)
+2. [Weapons](https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons)
+3. Items
+4. Enemies
+5. Modules
+6. Missions
+7. Secrets
+8. Community Guides
+
+</details>
+</td>
+</tr>
+</tbody>
+</table>
+
+### 
+
