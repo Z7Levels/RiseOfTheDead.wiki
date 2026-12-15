@@ -114,7 +114,7 @@ Template: "**Statistics**" — "Description of Statistics"
 
 ## P250
 **Tier:** 1<br>
-"A handy pistol."<br>
+"_A handy pistol._"<br>
 **[Passive] Weak Point Sense**: Shooting enemies reveal weak points, shooting them deals an additional 25% **PreModDamage**.
 </td>
 </tr>
