@@ -122,7 +122,7 @@ Template: "**Statistics**" — "Description of Statistics"
 <th rowspan="6" width="15%" align="center" valign="middle">Hit-scans</th>
 <th width="20%" align="center">Pistols</th>
 <td width="65%" align="center">
-<a href="LINK">P250</a> • <a href="LINK">CZ75-Auto</a> • <a href="LINK">Tec-9</a> • <a href="LINK">M9 Legacy</a> • <a href="LINK">Dual P250</a> • <a href="LINK">Revolver 454</a> • <a href="LINK">Desert Eagle</a>
+<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#p250">P250</a> • <a href="LINK">CZ75-Auto</a> • <a href="LINK">Tec-9</a> • <a href="LINK">M9 Legacy</a> • <a href="LINK">Dual P250</a> • <a href="LINK">Revolver 454</a> • <a href="LINK">Desert Eagle</a>
 </td>
 </tr>
 <tr>
@@ -336,13 +336,19 @@ Pistol
 <tr>
 <td colspan="2" align="left">
 <b>Source</b><br>
-_Mason_ (During Unconscious)
+<i>Mason</i> (During Unconscious)
 </td>
 </tr>
 <tr>
 <td colspan="2" align="left">
 <b>Trade</b><br>
-1,000**G** (without Premium)
+1,000<b>G</b> (without Premium)
+</td>
+</tr>
+<tr>
+<td colspan="2" align="left">
+<b>Navigation</b><br>
+<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#navigation">Go back up</a>
 </td>
 </tr>
 </tbody>
@@ -356,9 +362,10 @@ However, the P250's drawbacks, such as its low damage output and slightly low am
 
 ### Obtainability
 The P250 can be obtained during _Unconscious_, where it is given to the player by _Mason_ as a starting weapon. It can also be bought in the _store_ for 25 _perks_.
-Location Toy Gun Skin-Perm
 
-The Toy Gun P250 Skin-Perm can be obtained from opening the _Christmas Present 2024_ at a 7.2% drop chance. It can also be obtained by reaching Level 4 in the Frostivus _Mission Pass_.
+Skin-Perm Obtainability:
+
+- _The Toy Gun P250 Skin-Perm_ can be obtained from opening the _Christmas Present 2024_ at a 7.2% drop chance. It can also be obtained by reaching Level 4 in the Frostivus 2024 _Mission Pass_.
 
 ### Strategy
 
@@ -444,10 +451,10 @@ TBA
 
 ## Additional Facts
 
-1. Every weapon has it's own different statistics;
-2. Weapon condition can be just a 1 or 0;
-3. The only unobtainable weapon is the *The Inquisitor's Sword*, earned by contributing to the inquisition of bugs and testing in Rise of the Dead, basically a game-tester's exclusive weapon. It can only be given by command by the developer 
-4. The higher the tier of the weapon, the more XP it gains from kills;
-5. Tier 5 is the highest tier currently in game;
-6. You can buy Weapon blueprints or even pre-crafted Weapons from the Shops;
-7. TBA
+* Every weapon has it's own different statistics;
+* Weapon condition can be just a 1 or 0;
+* The only unobtainable weapon is the *The Inquisitor's Sword*, earned by contributing to the inquisition of bugs and testing in Rise of the Dead, basically a game-tester's exclusive weapon. It can only be given by command by the developer ;
+* The higher the tier of the weapon, the more XP it gains from kills;
+* Tier 5 is the highest tier currently in game;
+* You can buy Weapon blueprints or even pre-crafted Weapons from the Shops;
+* TBA
