@@ -274,4 +274,130 @@ Description
 </tbody>
 </table>
 
+<!-- Future stuff TBA -->
+
+<!-- 1. NAVIGATION -->
+<table width="100%">
+<thead>
+<tr>
+<th align="left"><h3>Navigation</h3></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">
+<a href="LINK_PISTOLS"><img src="https://github.com/user-attachments/assets/a9fb431a-c1a5-4b3a-9407-8d51ae6b0609" width="600" alt="Pistols"></a><br>
+<a href="LINK_SHOTGUNS"><img src="https://github.com/user-attachments/assets/1bdf5b69-a602-4561-adf6-893add2f8be6" width="600" alt="Shotguns"></a><br>
+<a href="LINK_SMGS"><img src="https://github.com/user-attachments/assets/e679eec1-b861-4a37-a271-a6516651f5bd" width="600" alt="Submachine Guns"></a><br>
+<a href="LINK_RIFLES"><img src="https://github.com/user-attachments/assets/4b46782a-dd74-4f86-89b8-984da5274380" width="600" alt="Rifles"></a><br>
+<a href="LINK_SNIPERS"><img src="https://github.com/user-attachments/assets/2faf3797-65b8-444e-8b78-a74ddf8e37c0" width="600" alt="Snipers"></a><br>
+<a href="LINK_HMGS"><img src="https://github.com/user-attachments/assets/f0911354-916a-47d4-9ac7-92d0857998b3" width="600" alt="Heavy Machine Guns"></a><br>
+<a href="LINK_PYRO"><img src="https://github.com/user-attachments/assets/ad6f75a3-c60c-4337-826b-231eede61286" width="600" alt="Pyrotechnics"></a><br>
+<a href="LINK_EXPLOSIVES"><img src="https://github.com/user-attachments/assets/35f796c8-8e78-41e4-ba21-7b9beee0ec8b" width="600" alt="Explosives"></a><br>
+<a href="LINK_BOWS"><img src="https://github.com/user-attachments/assets/218acebd-76e1-421b-9f25-226b6b2ed817" width="600" alt="Bows"></a><br>
+<a href="LINK_MELEES"><img src="https://github.com/user-attachments/assets/cbfe673e-f36e-4883-94ec-7e684404bbe3" width="600" alt="Melees"></a>
+</td>
+</tr>
+</tbody>
+</table>
+
+<!-- WEAPONS collaps -->
+<table width="100%">
+<tbody>
+<tr>
+<td>
+<details>
+<summary><b>Weapons</b> <sub>(Click to Expand / Collapse)</sub></summary>
+<br>
+
+<table width="100%">
+<tbody>
+<!-- HIT-SCANS -->
+<tr>
+<th rowspan="6" width="15%" align="center" valign="middle">Hit-scans</th>
+<th width="20%" align="center">Pistols</th>
+<td width="65%" align="center">
+<a href="LINK">P250</a> • <a href="LINK">CZ75-Auto</a> • <a href="LINK">Tec-9</a> • <a href="LINK">M9 Legacy</a> • <a href="LINK">Dual P250</a> • <a href="LINK">Revolver 454</a> • <a href="LINK">Desert Eagle</a>
+</td>
+</tr>
+<tr>
+<th align="center">Shotguns</th>
+<td align="center">
+<a href="LINK">XM1014</a> • <a href="LINK">Sawed-Off</a> • <a href="LINK">Mariner 590</a> • <a href="LINK">Rusty 48</a> • <a href="LINK">Rechamber 1216</a>
+</td>
+</tr>
+<tr>
+<th align="center">Submachine Guns</th>
+<td align="center">
+<a href="LINK">MP5</a> • <a href="LINK">MP7</a> • <a href="LINK">CZ-Scorpion EVO 3</a> • <a href="LINK">Vector X</a> • <a href="LINK">Dual Uzi</a>
+</td>
+</tr>
+<tr>
+<th align="center">Rifles</th>
+<td align="center">
+<a href="LINK">M4A4</a> • <a href="LINK">AK-47</a> • <a href="LINK">FN FAL</a> • <a href="LINK">SR-308</a>
+</td>
+</tr>
+<tr>
+<th align="center">Snipers</th>
+<td align="center">
+<a href="LINK">AWP</a> • <a href="LINK">Rec-21</a> • <a href="LINK">Grand Garand</a>
+</td>
+</tr>
+<tr>
+<th align="center">Heavy Machine Guns</th>
+<td align="center">
+<a href="LINK">Minigun</a> • <a href="LINK">Desolator Heavy</a>
+</td>
+</tr>
+
+<!-- LAUNCHERS -->
+<tr>
+<th rowspan="3" align="center" valign="middle">Launchers</th>
+<th align="center">Pyrotechnics</th>
+<td align="center">
+<a href="LINK">Flamethrower</a>
+</td>
+</tr>
+<tr>
+<th align="center">Explosives</th>
+<td align="center">
+<a href="LINK">Grenade Launcher</a> • <a href="LINK">AT4 Rocket Launcher</a>
+</td>
+</tr>
+<tr>
+<th align="center">Bows</th>
+<td align="center">
+<a href="LINK">Tactical Bow</a> • <a href="LINK">Arelshift Cross</a>
+</td>
+</tr>
+
+<!-- MELEES -->
+<tr>
+<th rowspan="3" align="center" valign="middle">Melees</th>
+<th align="center">Edged</th>
+<td align="center">
+<a href="LINK">Survival Knife</a> • <a href="LINK">Machete</a> • <a href="LINK">Fire Axe</a> • <a href="LINK">Chainsaw</a> • <a href="LINK">Jack's Scythe</a> • <a href="LINK">The Inquisitor's Sword</a> • <a href="LINK">Keytar</a> • <a href="LINK">Ice Picks</a>
+</td>
+</tr>
+<tr>
+<th align="center">Blunt</th>
+<td align="center">
+<a href="LINK">Crowbar</a> • <a href="LINK">Spiked Bat</a> • <a href="LINK">Sledgehammer</a> • <a href="LINK">Shovel</a> • <a href="LINK">Naughty Cane</a>
+</td>
+</tr>
+<tr>
+<th align="center">Pointed</th>
+<td align="center">
+<a href="LINK">Pickaxe</a> • <a href="LINK">Broom Spear</a> • <a href="LINK">Boomerang</a>
+</td>
+</tr>
+</tbody>
+</table>
+
+</details>
+</td>
+</tr>
+</tbody>
+</table>
 
