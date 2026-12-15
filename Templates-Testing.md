@@ -476,3 +476,7 @@ Description
 </tbody>
 </blockquote>
 
+notes to self:
+big the p250 col
+add items +to main contents
+other
