@@ -82,25 +82,130 @@ Template: "**Statistics**" — "Description of Statistics"
 
 ## Navigation
 
-[<img width="780" height="142" alt="image" src="https://github.com/user-attachments/assets/52b55476-75ff-4967-bed3-6a3ac8e03b42" />](https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#pistols)
+<table width="100%">
+<thead>
+<tr>
+<th align="left"><h3>Navigation</h3></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">
+<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#pistols"><img src="https://github.com/user-attachments/assets/a9fb431a-c1a5-4b3a-9407-8d51ae6b0609" width="600" alt="Pistols"></a><br>
+<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#shotguns"><img src="https://github.com/user-attachments/assets/1bdf5b69-a602-4561-adf6-893add2f8be6" width="600" alt="Shotguns"></a><br>
+<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#submachine-guns"><img src="https://github.com/user-attachments/assets/e679eec1-b861-4a37-a271-a6516651f5bd" width="600" alt="Submachine Guns"></a><br>
+<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#rifles"><img src="https://github.com/user-attachments/assets/4b46782a-dd74-4f86-89b8-984da5274380" width="600" alt="Rifles"></a><br>
+<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#snipers"><img src="https://github.com/user-attachments/assets/2faf3797-65b8-444e-8b78-a74ddf8e37c0" width="600" alt="Snipers"></a><br>
+<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#heavy-machine-guns"><img src="https://github.com/user-attachments/assets/f0911354-916a-47d4-9ac7-92d0857998b3" width="600" alt="Heavy Machine Guns"></a><br>
+<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#pyrotechnics"><img src="https://github.com/user-attachments/assets/ad6f75a3-c60c-4337-826b-231eede61286" width="600" alt="Pyrotechnics"></a><br>
+<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#explosives"><img src="https://github.com/user-attachments/assets/35f796c8-8e78-41e4-ba21-7b9beee0ec8b" width="600" alt="Explosives"></a><br>
+<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#bows"><img src="https://github.com/user-attachments/assets/218acebd-76e1-421b-9f25-226b6b2ed817" width="600" alt="Bows"></a><br>
+<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#melees"><img src="https://github.com/user-attachments/assets/cbfe673e-f36e-4883-94ec-7e684404bbe3" width="600" alt="Melees"></a>
+</td>
+</tr>
+</tbody>
+</table>
 
-<img width="780" height="142" alt="image" src="https://github.com/user-attachments/assets/869d1411-75c3-4243-984c-7ab4f31b7ae7" /> -shotguns hyperlink TBA
+<!-- Weap collaps -->
+<table width="100%">
+<tbody>
+<tr>
+<td>
+<details>
+<summary><b>Weapons</b> <sub>(Click to Expand / Collapse)</sub></summary>
+<br>
 
-<img width="780" height="142" alt="image" src="https://github.com/user-attachments/assets/e7ac8da2-9125-4660-bc9c-212ba961cb6e" /> -smg hyperlink TBA
+<table width="100%">
+<tbody>
+<!-- Hit t1 -->
+<tr>
+<th rowspan="6" width="15%" align="center" valign="middle">Hit-scans</th>
+<th width="20%" align="center">Pistols</th>
+<td width="65%" align="center">
+<a href="LINK">P250</a> • <a href="LINK">CZ75-Auto</a> • <a href="LINK">Tec-9</a> • <a href="LINK">M9 Legacy</a> • <a href="LINK">Dual P250</a> • <a href="LINK">Revolver 454</a> • <a href="LINK">Desert Eagle</a>
+</td>
+</tr>
+<tr>
+<th align="center">Shotguns</th>
+<td align="center">
+<a href="LINK">XM1014</a> • <a href="LINK">Sawed-Off</a> • <a href="LINK">Mariner 590</a> • <a href="LINK">Rusty 48</a> • <a href="LINK">Rechamber 1216</a>
+</td>
+</tr>
+<tr>
+<th align="center">Submachine Guns</th>
+<td align="center">
+<a href="LINK">MP5</a> • <a href="LINK">MP7</a> • <a href="LINK">CZ-Scorpion EVO 3</a> • <a href="LINK">Vector X</a> • <a href="LINK">Dual Uzi</a>
+</td>
+</tr>
+<tr>
+<th align="center">Rifles</th>
+<td align="center">
+<a href="LINK">M4A4</a> • <a href="LINK">AK-47</a> • <a href="LINK">FN FAL</a> • <a href="LINK">SR-308</a>
+</td>
+</tr>
+<tr>
+<th align="center">Snipers</th>
+<td align="center">
+<a href="LINK">AWP</a> • <a href="LINK">Rec-21</a> • <a href="LINK">Grand Garand</a>
+</td>
+</tr>
+<tr>
+<th align="center">Heavy Machine Guns</th>
+<td align="center">
+<a href="LINK">Minigun</a> • <a href="LINK">Desolator Heavy</a>
+</td>
+</tr>
 
-<img width="780" height="142" alt="image" src="https://github.com/user-attachments/assets/d134b861-d78d-4b69-ba66-83c2117b5d1e" /> -rifles hyperlink TBA
+<!-- Launchers t2 -->
+<tr>
+<th rowspan="3" align="center" valign="middle">Launchers</th>
+<th align="center">Pyrotechnics</th>
+<td align="center">
+<a href="LINK">Flamethrower</a>
+</td>
+</tr>
+<tr>
+<th align="center">Explosives</th>
+<td align="center">
+<a href="LINK">Grenade Launcher</a> • <a href="LINK">AT4 Rocket Launcher</a>
+</td>
+</tr>
+<tr>
+<th align="center">Bows</th>
+<td align="center">
+<a href="LINK">Tactical Bow</a> • <a href="LINK">Arelshift Cross</a>
+</td>
+</tr>
 
-<img width="780" height="142" alt="image" src="https://github.com/user-attachments/assets/00e88727-dc58-431e-bc07-d6ed7183a556" /> -snipers hyperlink TBA
+<!-- Melees t3 -->
+<tr>
+<th rowspan="3" align="center" valign="middle">Melees</th>
+<th align="center">Edged</th>
+<td align="center">
+<a href="LINK">Survival Knife</a> • <a href="LINK">Machete</a> • <a href="LINK">Fire Axe</a> • <a href="LINK">Chainsaw</a> • <a href="LINK">Jack's Scythe</a> • <a href="LINK">The Inquisitor's Sword</a> • <a href="LINK">Keytar</a> • <a href="LINK">Ice Picks</a>
+</td>
+</tr>
+<tr>
+<th align="center">Blunt</th>
+<td align="center">
+<a href="LINK">Crowbar</a> • <a href="LINK">Spiked Bat</a> • <a href="LINK">Sledgehammer</a> • <a href="LINK">Shovel</a> • <a href="LINK">Naughty Cane</a>
+</td>
+</tr>
+<tr>
+<th align="center">Pointed</th>
+<td align="center">
+<a href="LINK">Pickaxe</a> • <a href="LINK">Broom Spear</a> • <a href="LINK">Boomerang</a>
+</td>
+</tr>
+</tbody>
+</table>
 
-<img width="780" height="142" alt="image" src="https://github.com/user-attachments/assets/c764820a-d892-40d7-9567-2261a7d94723" /> -hmg hyperlink TBA
+</details>
+</td>
+</tr>
+</tbody>
+</table>
 
-<img width="780" height="142" alt="image" src="https://github.com/user-attachments/assets/2511bbc5-be9d-46dc-95c7-4571974b4b22" /> -pyrotechnics hyperlink TBA
-
-<img width="780" height="142" alt="image" src="https://github.com/user-attachments/assets/c0a6c4e8-113a-42bc-8967-782745ec226b" /> -explosives hyperlink TBA
-
-<img width="780" height="142" alt="image" src="https://github.com/user-attachments/assets/31446e40-a994-4e52-9661-ca6b14518053" /> -bows hyperlink TBA
-
-<img width="780" height="142" alt="image" src="https://github.com/user-attachments/assets/43428a95-edad-4784-89d6-b95a631db4b3" /> -melee hyperlink TBA
 
 ## Pistols
 
@@ -317,6 +422,25 @@ It is **not** recommended to use the P250 to defeat strong _Bosses_ and _Surviva
 
 
 </div>
+
+## Shotguns
+TBA
+## Submachine Guns
+TBA
+## Rifles
+TBA
+## Snipers
+TBA
+## Heavy Machine Guns
+TBA
+## Pyrotechnics 
+TBA
+## Explosives
+TBA
+## Bows
+TBA
+## Melees
+TBA
 
 ## Additional Facts
 
