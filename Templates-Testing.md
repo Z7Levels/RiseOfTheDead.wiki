@@ -403,7 +403,7 @@ Description
 
 <!-- Weapons collapse differnet test 2 -->
 
-<table width="100%">
+<blockquote width="100%">
 <tbody>
 <tr>
 <td>
@@ -500,5 +500,5 @@ Description
 </td>
 </tr>
 </tbody>
-</table>
+</blockquote>
 
