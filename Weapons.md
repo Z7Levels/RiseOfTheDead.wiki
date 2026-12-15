@@ -1,4 +1,4 @@
-## Summary
+# Summary
 **Weapons** are the main part of one's equipment, one of the primary aspects of gameplay in _[Rise of the Dead](https://www.roblox.com/games/141084271/Rise-of-the-Dead)_. They come in various tiers and types, used both by Players and NPCs in-game. Weapons have different functional as well, but every **Gun** is important as any other when it comes to **Levels**:
 
 
@@ -80,7 +80,7 @@ Template: "**Statistics**" — "Description of Statistics"
 
 </details>
 
-## Weapons
+# Weapons
 
 <table width="100%">
 <thead>
@@ -449,7 +449,7 @@ TBA
 ## Melees
 TBA
 
-## Additional Facts
+# Additional Facts
 
 * Every weapon has it's own different statistics;
 * Weapon condition can be just a 1 or 0;
