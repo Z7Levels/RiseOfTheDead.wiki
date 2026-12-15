@@ -85,7 +85,7 @@ Template: "**Statistics**" — "Description of Statistics"
 <table width="100%">
 <thead>
 <tr>
-<th align="left"><h3>Navigation</h3></th>
+<th align="left"><h2>Navigation</h2></th>
 </tr>
 </thead>
 <tbody>
