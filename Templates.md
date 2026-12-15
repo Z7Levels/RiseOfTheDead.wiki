@@ -401,15 +401,19 @@ Description
 </tbody>
 </table>
 
-<!-- Weapons collapse differnet test -->
+<!-- Weapons collapse differnet test 2 -->
 
-<details>
+<table width="100%">
+<tbody>
+<tr>
+<td>
+<details open>
 <summary><b>Weapons</b> <sub>(Click to Expand / Collapse)</sub></summary>
 <br>
 
 <table width="100%">
 <tbody>
-<!-- HIT-SCANS GROUP -->
+<!-- HIT-SCANS t1 -->
 <tr>
 <th rowspan="6" align="center" valign="middle">Hit-scans</th>
 <th align="center">Pistols</th>
@@ -448,7 +452,7 @@ Description
 </td>
 </tr>
 
-<!-- LAUNCHERS GROUP -->
+<!-- LAUNCHERS t2 -->
 <tr>
 <th rowspan="3" align="center" valign="middle">Launchers</th>
 <th align="center">Pyrotechnics</th>
@@ -469,7 +473,7 @@ Description
 </td>
 </tr>
 
-<!-- MELEES GROUP -->
+<!-- MELEES t3 -->
 <tr>
 <th rowspan="3" align="center" valign="middle">Melees</th>
 <th align="center">Edged</th>
@@ -493,3 +497,8 @@ Description
 </table>
 
 </details>
+</td>
+</tr>
+</tbody>
+</table>
+
