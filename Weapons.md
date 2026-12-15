@@ -82,7 +82,7 @@ Template: "**Statistics**" — "Description of Statistics"
 
 ## Navigation
 
-[<img width="780" height="142" alt="image" src="https://github.com/user-attachments/assets/52b55476-75ff-4967-bed3-6a3ac8e03b42" />](https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons/_edit#pistols)
+[<img width="780" height="142" alt="image" src="https://github.com/user-attachments/assets/52b55476-75ff-4967-bed3-6a3ac8e03b42" />](https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#pistols)
 
 <img width="780" height="142" alt="image" src="https://github.com/user-attachments/assets/869d1411-75c3-4243-984c-7ab4f31b7ae7" /> -shotguns hyperlink TBA
 
