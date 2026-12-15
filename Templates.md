@@ -286,7 +286,7 @@ Description
 <tbody>
 <tr>
 <td align="center">
-<a href="LINK_PISTOLS"><img src="https://github.com/user-attachments/assets/a9fb431a-c1a5-4b3a-9407-8d51ae6b0609" width="600" alt="Pistols"></a><br>
+<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#pistols"><img src="https://github.com/user-attachments/assets/a9fb431a-c1a5-4b3a-9407-8d51ae6b0609" width="600" alt="Pistols"></a><br>
 <a href="LINK_SHOTGUNS"><img src="https://github.com/user-attachments/assets/1bdf5b69-a602-4561-adf6-893add2f8be6" width="600" alt="Shotguns"></a><br>
 <a href="LINK_SMGS"><img src="https://github.com/user-attachments/assets/e679eec1-b861-4a37-a271-a6516651f5bd" width="600" alt="Submachine Guns"></a><br>
 <a href="LINK_RIFLES"><img src="https://github.com/user-attachments/assets/4b46782a-dd74-4f86-89b8-984da5274380" width="600" alt="Rifles"></a><br>
