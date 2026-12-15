@@ -217,7 +217,7 @@ Template: "**Statistics**" — "Description of Statistics"
 </td>
 <td colspan="2" align="left" valign="middle">
 
-## P250
+### P250
 **Tier:** 1<br>
 "_A handy pistol._"<br>
 **[Passive] Weak Point Sense**: Shooting enemies reveal weak points, shooting them deals an additional 25% **PreModDamage**.
@@ -257,7 +257,7 @@ Template: "**Statistics**" — "Description of Statistics"
 <table align="right" width="320">
 <thead>
 <tr>
-<th colspan="2" align="center"><h3>P250</h3></th>
+<th colspan="2" align="center"><big>P250</big></th>
 </tr>
 </thead>
 <tbody>
