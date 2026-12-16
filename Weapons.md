@@ -122,7 +122,7 @@ Template: "**Statistics**" — "Description of Statistics"
 <th rowspan="6" width="15%" align="center" valign="middle">Hit-scans</th>
 <th width="20%" align="center">Pistols</th>
 <td width="65%" align="center">
-<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#p250">P250</a> • <a href="LINK">CZ75-Auto</a> • <a href="LINK">Tec-9</a> • <a href="LINK">M9 Legacy</a> • <a href="LINK">Dual P250</a> • <a href="LINK">Revolver 454</a> • <a href="LINK">Desert Eagle</a>
+<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#p250">P250</a> • <a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#cz75-auto">CZ75-Auto</a> • <a href="LINK">Tec-9</a> • <a href="LINK">M9 Legacy</a> • <a href="LINK">Dual P250</a> • <a href="LINK">Revolver 454</a> • <a href="LINK">Desert Eagle</a>
 </td>
 </tr>
 <tr>
@@ -209,7 +209,7 @@ Template: "**Statistics**" — "Description of Statistics"
 
 ## Pistols
 
-<!-- Content will go here -->
+<!-- Content -->
 
 
 <table width="260">
@@ -251,7 +251,7 @@ Template: "**Statistics**" — "Description of Statistics"
 </td>
 <td colspan="2" align="left" valign="middle">
 
-<br><big>P250</big>
+<br><b>P250</b>
 
 </br>
 <b>Tier</b>: 1<br>
@@ -293,7 +293,7 @@ Template: "**Statistics**" — "Description of Statistics"
 <table align="right" width="320">
 <thead>
 <tr>
-<th colspan="2" align="center"><big>P250</big></th>
+<th colspan="2" align="center"><b>P250</b></th>
 </tr>
 </thead>
 <tbody>
@@ -464,7 +464,7 @@ It is **not** recommended to use the P250 to defeat strong _Bosses_ and _Surviva
 <div align="center">
 </div>
 
-<!-- CZ750-Auto weapon -->
+<!-- CZ75-Auto weapon -->
 
 ### CZ75-Auto
 
@@ -524,7 +524,7 @@ It is **not** recommended to use the P250 to defeat strong _Bosses_ and _Surviva
 <table align="right" width="320">
 <thead>
 <tr>
-<th colspan="2" align="center"><h3>CZ75-Auto</h3></th>
+<th colspan="2" align="center"><b>CZ75-Auto</b></th>
 </tr>
 </thead>
 <tbody>
