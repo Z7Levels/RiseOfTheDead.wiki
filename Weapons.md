@@ -625,7 +625,7 @@ Pistol
 <tr>
 <td colspan="2" align="left">
 <b>Navigation</b><br>
-<a href="LINK">Go back up</a>
+<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#navigation">Go back up</a>
 </td>
 </tr>
 </tbody>
