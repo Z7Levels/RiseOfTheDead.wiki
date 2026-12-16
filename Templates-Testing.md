@@ -1,6 +1,9 @@
 >[!CAUTION]
 Whoever visiting this page: It does not contain any information and is simply a page made by @Z7Levels for @Z7Levels to create new pages and sort information easier in the future. You could say it is a Testing page. This will not be deleted until this whole wiki will be considered complete. Changes are first made here until copied into main pages like a draft. The links on this page will stop leading anywhere starting from this edit. Templates will have "LINK" instead to ease up the editing work
 
+<!-- Weapon name box -->
+
+### Weapon
 
 <table width="100%">
 <thead>
@@ -10,10 +13,12 @@ Whoever visiting this page: It does not contain any information and is simply a 
 </td>
 <td colspan="2" align="left" valign="middle">
 
-## Weapon Name
-**Tier:** Number<br>
-"Cool description."<br>
-**[Passive] Name for the Passive**: Description of the **Passive**.
+<br><big>WEAPON</big>
+
+</br>
+<b>Tier</b>: NUM<br>
+"<i>Cool description.</i>"<br>
+<b>[Passive] Passive Name<b>: Cool Passive Description.
 </td>
 </tr>
 </thead>
@@ -43,6 +48,8 @@ Whoever visiting this page: It does not contain any information and is simply a 
 </tr>
 </tbody>
 </table>
+
+<!-- Weapon's page collapse-->
 
 <details>
 <summary><b> Fold/Unfold more about WeaponName </b></summary>
@@ -130,15 +137,16 @@ Pistol
 <td colspan="2" align="left">
 <b>Source</b><br>
 <i>SOURCE</i>
+
+<i>SOURCE2</i></br>
 </td>
 </tr>
 <tr>
 <td colspan="2" align="left">
 <b>Trade</b><br>
 TAXNUM<b>G</b> (without Premium)
-TAXNUM<b>G</b> (with Premium)
-or
-TAXNUM<b>G</b> (base tax)
+
+TAXNUM<b>G</b> (with Premium) (or TAXNUM<b>G</b> (base tax))</br
 </td>
 </tr>
 <tr>
@@ -156,6 +164,10 @@ Information here
 
 ### Obtainability
 Item obtainability here
+
+Blueprint requirements:
+
+- Blueprint crafting requirements here
 
 Skin-Perm Obtainability: 
 
@@ -227,7 +239,9 @@ Description
 </tbody>
 </table>
 
-<!-- Contents -->
+
+<!-- Contents temp-->
+
 <table width="260">
 <thead>
 <tr>
@@ -240,7 +254,7 @@ Description
 <details open>
 <summary><b>Show / Hide Sections</b></summary>
 
-* [name](LINK)
+1.[name](LINK)
 
 </details>
 </td>
@@ -275,7 +289,7 @@ Description
 </tbody>
 </table>
 
-<!-- Old collaps -->
+<!-- Weapon t collapse old do not use-->
 <table width="100%">
 <tbody>
 <tr>
@@ -375,7 +389,7 @@ Description
 </tbody>
 </table>
 
-<!-- Weapons collapse differnet test 2 -->
+<!-- Weapons collapse t different new -->
 
 <blockquote width="100%">
 <tbody>
@@ -476,7 +490,241 @@ Description
 </tbody>
 </blockquote>
 
+<!-- building cz75-auto ALOHERE -->
+
+### CZ75-Auto
+
+<table width="100%">
+<thead>
+<tr>
+<td width="110" align="center" valign="middle">
+<img src="https://github.com/user-attachments/assets/d172c25b-aa8e-44aa-b34d-4bba166312bd" width="80" alt="Icon">
+</td>
+<td colspan="2" align="left" valign="middle">
+
+<br><big>CZ75-Auto</big>
+
+</br>
+<b>Tier</b>: 1<br>
+"<i>High fire-rate automatic pistol.</i>"<br>
+<b>[Passive] Damage Rev</b>: Does more damage the less ammo you have left in your magazine.
+</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="3" align="center">STATISTICS</th>
+</tr>
+<tr>
+<td width="33%"><b>Damage:</b> 20-290</td>
+<td width="33%"><b>Refill Cost:</b> $4</td>
+<td width="33%"><b>Trigger Mode:</b> Full-Automatic</td>
+</tr>
+<tr>
+<td><b>Fire Rate:</b> 440 RPM</td>
+<td><b>Magazine Size:</b> 16</td>
+<td><b>Ammo Capacity:</b> 64</td>
+</tr>
+<tr>
+<td><b>Reload Time:</b> ≈3s</td>
+<td><b>Multishot:</b> 1</td>
+<td><b>Inaccuracy:</b> 2</td>
+</tr>
+<tr>
+<td><b>Headshot Multiplier:</b> +50%</td>
+<td><b>Inaccuracy Decay Speed:</b> ≈1s</td>
+<td><b>Focus Time:</b> ≈0s</td>
+</tr>
+<tr>
+<th colspan="3" align="left"><b>Damage Rev:</b> +200%</th>
+</tr>
+</tbody>
+</table>
+
+
+<!-- CZ75-Auto's page collapse HEEEEEEEEEEEEERE-->
+
+<details>
+<summary><b> Fold/Unfold more about CZ75-Auto </b></summary>
+
+<table align="right" width="320">
+<thead>
+<tr>
+<th colspan="2" align="center"><h3>CZ75-Auto</h3></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="2" align="center">
+<img src="https://github.com/user-attachments/assets/ef3dc69b-223c-4ba6-b6bb-8bdc34b8b930" width="180" alt="Icon">
+</td>
+</tr>
+<tr>
+<td colspan="2" align="left">
+<b>Type</b><br>
+Pistol
+</td>
+</tr>
+<tr>
+<th colspan="2" align="center">STATISTICS</th>
+</tr>
+<tr>
+<td width="50%" align="center"><b>Base Damage</b><br>20</td>
+<td width="50%" align="center"><b>Maximum Mastery Damage</b><br>290</td>
+</tr>
+<tr>
+<td align="center"><b>Headshot Multiplier</b><br>50% ≈(+10)</td>
+<td align="center"><b>Damage Rev</b><br>200%</td>
+</tr>
+<tr>
+<td align="center"><b>Fire Rate</b><br>440 RPM</td>
+<td align="center"><b>Reload Time</b><br>≈3s</td>
+</tr>
+<tr>
+<td align="center"><b>Magazine Size</b><br>16</td>
+<td align="center"><b>Ammo Capacity</b><br>64</td>
+</tr>
+<tr>
+<td align="center"><b>Multishot</b><br>1</td>
+<td align="center"><b>Inaccuracy</b><br>2</td>
+</tr>
+<tr>
+<td align="center"><b>Inaccuracy Decay Speed</b><br>≈1s</td>
+<td align="center"><b>Focus Time</b><br>≈0s</td>
+</tr>
+<tr>
+<td align="center"><b>Trigger Mode</b><br>Full-Automatic</td>
+<td align="center"><b>Bullet Type</b><br>Hitscan</td>
+</tr>
+<tr>
+<th colspan="2" align="center"><b>Base Mastery</b></th>
+</tr>
+<tr>
+<th colspan="2" align="center">6,8%</th>
+</tr>
+<tr>
+<th colspan="2" align="center">DAMAGE OUTPUTS</th>
+</tr>
+<tr>
+<td align="center" valign="top">
+<b>Total Ammo Damage</b><br>
+• ≈3,200 <sub>(Base)</sub><br>
+• ≈46,400 <sub>(Max)</sub>
+</td>
+<td align="center" valign="top">
+<b>Damage Per Second</b><br>
+• ≈133.33 <sub>(Base)</sub><br>
+• ≈1,933.33 <sub>(Max)</sub>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">
+<b>Damage Per Minute</b><br>
+• ≈3,555.6 <sub>(Base)</sub><br>
+• ≈51,556 <sub>(Max)</sub>
+</td>
+<td align="center" valign="top">
+<b>Magazine Damage</b><br>
+• ≈640 <sub>(Base)</sub><br>
+• ≈9,280 <sub>(Max)</sub>
+</td>
+</tr>
+<tr>
+<th colspan="2" align="center">MISCELLANEOUS</th>
+</tr>
+<tr>
+<td colspan="2" align="left">
+<b>Source</b><br>
+<i>Shop</i> — Blueprint: $100
+
+<i>Shop</i> — Weapon: 50 <i>Perks</i></br>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="left">
+<b>Trade</b><br>
+1000<b>G</b> (without Premium)
+
+0<b>G</b> (with Premium)</br>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="left">
+<b>Navigation</b><br>
+<a href="LINK">Go back up</a>
+</td>
+</tr>
+</tbody>
+</table>
+
+### Overview
+
+The CZ75-Auto is a fully-automatic pistol that has a fast fire rate for a pistol and a very cheap refill cost per magazine. In addition, it comes with damage rev that causes the weapon to deal significantly more damage based on the amount of missing ammo in the magazine.
+
+Despite this unique trait, it has many downsides, such as having the lowest base damage out of all pistols, a short damage drop-off range, a low magazine size for an automatic weapon, and a low ammo capacity for an automatic weapon. As a result, defeating tougher _enemies_ quickly with this weapon will be more difficult, although the CZ75-Auto can still be a viable backup for newer players.
+
+### Obtainability
+The CZ75-Auto can be bought from the store, either in blueprint form for $100 or pre-built for 50 perks.
+
+Blueprint Requirements
+
+- 60 _Metal Scraps_
+
+### Strategy
+
+- The CZ75-Auto could be used as an alternative to P250 to when the latter runs out of ammo as it also can be used to dispatch small to medium hordes of low level _zombies_ in close to medium range combat.
+- Due to it's unaccuracy while moving, it's not ideal to use it while running unless shooting in close range. Upgrading your _skill_ "Trained In Arms" will improve the gun's accuracy which will make it easier to use in combat.
+- Not particularly good for hitting small hitboxes such as weak points, with which CZ75-Auto is not recommended for long range combat
+
+It is **not** recommended to use CZ75-Auto to defeat strong bosses or clear zombies in _raids_ and _survivals_ due to it having the lowest base damage among all pistols, short damage drop-off range, low ammo capacity and magazine size. 
+
+### History
+<table width="100%">
+<tbody>
+<tr>
+<td>
+
+* **<u>v2.0.0</u>**
+  * Reworked CZ-75 Auto Animations.
+  * Updated CZ-75 Auto icon
+* **<u>v1.5.0</u>**
+  * Added Damage Rev to CZ75-Auto.
+* **<u>v1.4.8</u>**
+  * (Undocumented) Reworked CZ75-Auto Model.
+* **<u>v1.2.6</u>**
+  * Increased CZ75-Auto Headshot Multiplier from 40% to 50%
+* **<u>v1.1.2</u>**
+  * Increased CZ75-Auto Magazine Size from 12 to 14.
+* **<u>v1.0.7u>**
+  * Increased CZ75-Auto Base Damage from 18 to 20.
+  * Increased CZ75-Auto Ammo Capacity from 3 magazines to 5 magazines.
+  * Decreased CZ75-Auto Fire Rate from 600 to 400 RPM.
+* **<u>v1.0 Beta</u>**
+  * CZ75-Auto reintroduced.
+* **<u>Legacy v2.6.8</u>**
+  * Increased CZ75-Auto Magazine Size from 13 to 16.
+* **<u>Legacy v2.6.0</u>**
+  * Reworked CZ75-Auto Model and Animations.
+* **<u>Legacy vUnknownu>**
+  *CZ75-Auto added.
+
+</details>
+</td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+<div align="center">
+
+
+</div>
+
+
 notes to self:
-big the p250 col
-add items +to main contents
-other
+- add navigation option in weapon' pages to go back to weapon box 2 (prio)
+- add content navigation for every weapon type
+- add skin icons to weapon page col
+- add items + to main contents
+- weapon type navigation from weap t
