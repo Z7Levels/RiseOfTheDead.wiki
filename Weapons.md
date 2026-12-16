@@ -209,6 +209,40 @@ Template: "**Statistics**" — "Description of Statistics"
 
 ## Pistols
 
+<!-- Content will go here -->
+
+
+<table width="260">
+<thead>
+<tr>
+<th align="left">☰ Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<details open>
+<summary><b>Show / Hide Sections</b></summary>
+
+1. [P250](https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#p250)
+2. [CZ75-Auto](https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#cz75-auto)
+3. [Tec-9](LINK)
+4. [M9 Legacy](LINK)
+5. [Dual P250](LINK)
+6. [Revolver 454](LINK)
+7. [Desert Eagle](LINK)
+
+</details>
+</td>
+</tr>
+</tbody>
+</table>
+
+
+<!-- P250 weapon info -->
+
+### P250
+
 <table width="100%">
 <thead>
 <tr>
@@ -217,10 +251,12 @@ Template: "**Statistics**" — "Description of Statistics"
 </td>
 <td colspan="2" align="left" valign="middle">
 
-### P250
-**Tier:** 1<br>
-"_A handy pistol._"<br>
-**[Passive] Weak Point Sense**: Shooting enemies reveal weak points, shooting them deals an additional 25% **PreModDamage**.
+<br><big>P250</big>
+
+</br>
+<b>Tier</b>: 1<br>
+"<i>A handy pistol.</i>"<br>
+<b>[Passive] Weak Point Sense<b>: Shooting enemies reveal weak points, shooting them deals an additional 25% <b>PreModDamage</b>.
 </td>
 </tr>
 </thead>
@@ -337,6 +373,7 @@ Pistol
 <td colspan="2" align="left">
 <b>Source</b><br>
 <i>Mason</i> (During Unconscious)
+<br><i>Shop</i> — 25 perks</br>
 </td>
 </tr>
 <tr>
@@ -424,11 +461,240 @@ It is **not** recommended to use the P250 to defeat strong _Bosses_ and _Surviva
 </table>
 
 </details>
+<div align="center">
+</div>
+
+<!-- CZ750-Auto weapon -->
+
+### CZ75-Auto
+
+<table width="100%">
+<thead>
+<tr>
+<td width="110" align="center" valign="middle">
+<img src="https://github.com/user-attachments/assets/d172c25b-aa8e-44aa-b34d-4bba166312bd" width="80" alt="Icon">
+</td>
+<td colspan="2" align="left" valign="middle">
+
+<br><big>CZ75-Auto</big>
+
+</br>
+<b>Tier</b>: 1<br>
+"<i>High fire-rate automatic pistol.</i>"<br>
+<b>[Passive] Damage Rev</b>: Does more damage the less ammo you have left in your magazine.
+</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="3" align="center">STATISTICS</th>
+</tr>
+<tr>
+<td width="33%"><b>Damage:</b> 20-290</td>
+<td width="33%"><b>Refill Cost:</b> $4</td>
+<td width="33%"><b>Trigger Mode:</b> Full-Automatic</td>
+</tr>
+<tr>
+<td><b>Fire Rate:</b> 440 RPM</td>
+<td><b>Magazine Size:</b> 16</td>
+<td><b>Ammo Capacity:</b> 64</td>
+</tr>
+<tr>
+<td><b>Reload Time:</b> ≈3s</td>
+<td><b>Multishot:</b> 1</td>
+<td><b>Inaccuracy:</b> 2</td>
+</tr>
+<tr>
+<td><b>Headshot Multiplier:</b> +50%</td>
+<td><b>Inaccuracy Decay Speed:</b> ≈1s</td>
+<td><b>Focus Time:</b> ≈0s</td>
+</tr>
+<tr>
+<th colspan="3" align="left"><b>Damage Rev:</b> +200%</th>
+</tr>
+</tbody>
+</table>
+
+
+<!-- CZ75-Auto's page collapse-->
+
+<details>
+<summary><b> Fold/Unfold more about CZ75-Auto </b></summary>
+
+<table align="right" width="320">
+<thead>
+<tr>
+<th colspan="2" align="center"><h3>CZ75-Auto</h3></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="2" align="center">
+<img src="https://github.com/user-attachments/assets/ef3dc69b-223c-4ba6-b6bb-8bdc34b8b930" width="180" alt="Icon">
+</td>
+</tr>
+<tr>
+<td colspan="2" align="left">
+<b>Type</b><br>
+Pistol
+</td>
+</tr>
+<tr>
+<th colspan="2" align="center">STATISTICS</th>
+</tr>
+<tr>
+<td width="50%" align="center"><b>Base Damage</b><br>20</td>
+<td width="50%" align="center"><b>Maximum Mastery Damage</b><br>290</td>
+</tr>
+<tr>
+<td align="center"><b>Headshot Multiplier</b><br>50% ≈(+10)</td>
+<td align="center"><b>Damage Rev</b><br>200%</td>
+</tr>
+<tr>
+<td align="center"><b>Fire Rate</b><br>400 RPM</td>
+<td align="center"><b>Reload Time</b><br>≈3s</td>
+</tr>
+<tr>
+<td align="center"><b>Magazine Size</b><br>16</td>
+<td align="center"><b>Ammo Capacity</b><br>64</td>
+</tr>
+<tr>
+<td align="center"><b>Multishot</b><br>1</td>
+<td align="center"><b>Inaccuracy</b><br>2</td>
+</tr>
+<tr>
+<td align="center"><b>Inaccuracy Decay Speed</b><br>≈1s</td>
+<td align="center"><b>Focus Time</b><br>≈0s</td>
+</tr>
+<tr>
+<td align="center"><b>Trigger Mode</b><br>Full-Automatic</td>
+<td align="center"><b>Bullet Type</b><br>Hitscan</td>
+</tr>
+<tr>
+<th colspan="2" align="center"><b>Base Mastery</b></th>
+</tr>
+<tr>
+<th colspan="2" align="center">6,8%</th>
+</tr>
+<tr>
+<th colspan="2" align="center">DAMAGE OUTPUTS</th>
+</tr>
+<tr>
+<td align="center" valign="top">
+<b>Total Ammo Damage</b><br>
+• ≈3,200 <sub>(Base)</sub><br>
+• ≈46,400 <sub>(Max)</sub>
+</td>
+<td align="center" valign="top">
+<b>Damage Per Second</b><br>
+• ≈133.33 <sub>(Base)</sub><br>
+• ≈1,933.33 <sub>(Max)</sub>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">
+<b>Damage Per Minute</b><br>
+• ≈3,555.6 <sub>(Base)</sub><br>
+• ≈51,556 <sub>(Max)</sub>
+</td>
+<td align="center" valign="top">
+<b>Magazine Damage</b><br>
+• ≈640 <sub>(Base)</sub><br>
+• ≈9,280 <sub>(Max)</sub>
+</td>
+</tr>
+<tr>
+<th colspan="2" align="center">MISCELLANEOUS</th>
+</tr>
+<tr>
+<td colspan="2" align="left">
+<b>Source</b><br>
+<i>Shop</i> — Blueprint: $100
+
+<i>Shop</i> — Weapon: 50 <i>Perks</i></br>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="left">
+<b>Trade</b><br>
+1000<b>G</b> (without Premium)
+
+0<b>G</b> (with Premium)</br>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="left">
+<b>Navigation</b><br>
+<a href="LINK">Go back up</a>
+</td>
+</tr>
+</tbody>
+</table>
+
+### Overview
+
+The CZ75-Auto is a fully-automatic pistol that has a fast fire rate for a pistol and a very cheap refill cost per magazine. In addition, it comes with damage rev that causes the weapon to deal significantly more damage based on the amount of missing ammo in the magazine.
+
+Despite this unique trait, it has many downsides, such as having the lowest base damage out of all pistols, a short damage drop-off range, a low magazine size for an automatic weapon, and a low ammo capacity for an automatic weapon. As a result, defeating tougher _enemies_ quickly with this weapon will be more difficult, although the CZ75-Auto can still be a viable backup for newer players.
+
+### Obtainability
+The CZ75-Auto can be bought from the store, either in blueprint form for $100 or pre-built for 50 perks.
+
+Blueprint Requirements
+
+- 60 _Metal Scraps_
+
+### Strategy
+
+- The CZ75-Auto could be used as an alternative to P250 to when the latter runs out of ammo as it also can be used to dispatch small to medium hordes of low level _zombies_ in close to medium range combat.
+- Due to it's unaccuracy while moving, it's not ideal to use it while running unless shooting in close range. Upgrading your _skill_ "Trained In Arms" will improve the gun's accuracy which will make it easier to use in combat.
+- Not particularly good for hitting small hitboxes such as weak points, with which CZ75-Auto is not recommended for long range combat
+
+It is **not** recommended to use CZ75-Auto to defeat strong bosses or clear zombies in _raids_ and _survivals_ due to it having the lowest base damage among all pistols, short damage drop-off range, low ammo capacity and magazine size. 
+
+### History
+<table width="100%">
+<tbody>
+<tr>
+<td>
+
+* **<u>v2.0.0</u>**
+  * Reworked CZ-75 Auto Animations.
+  * Updated CZ-75 Auto icon
+* **<u>v1.5.0</u>**
+  * Added Damage Rev to CZ75-Auto.
+* **<u>v1.4.8</u>**
+  * (Undocumented) Reworked CZ75-Auto Model.
+* **<u>v1.2.6</u>**
+  * Increased CZ75-Auto Headshot Multiplier from 40% to 50%
+* **<u>v1.1.2</u>**
+  * Increased CZ75-Auto Magazine Size from 12 to 14.
+* **<u>v1.0.7u>**
+  * Increased CZ75-Auto Base Damage from 18 to 20.
+  * Increased CZ75-Auto Ammo Capacity from 3 magazines to 5 magazines.
+  * Decreased CZ75-Auto Fire Rate from 600 to 400 RPM.
+* **<u>v1.0 Beta</u>**
+  * CZ75-Auto reintroduced.
+* **<u>Legacy v2.6.8</u>**
+  * Increased CZ75-Auto Magazine Size from 13 to 16.
+* **<u>Legacy v2.6.0</u>**
+  * Reworked CZ75-Auto Model and Animations.
+* **<u>Legacy vUnknownu>**
+  *CZ75-Auto added.
+
+</details>
+</td>
+</tr>
+</tbody>
+</table>
+
+</details>
 
 <div align="center">
 
 
 </div>
+
 
 ## Shotguns
 TBA
