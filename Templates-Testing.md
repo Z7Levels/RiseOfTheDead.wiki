@@ -1,6 +1,224 @@
 >[!CAUTION]
 Whoever visiting this page: It does not contain any information and is simply a page made by @Z7Levels for @Z7Levels to create new pages and sort information easier in the future. You could say it is a Testing page. This will not be deleted until this whole wiki will be considered complete. Changes are first made here until copied into main pages like a draft. The links on this page will stop leading anywhere starting from this edit. Templates will have "LINK" instead to ease up the editing work
 
+<!-- current wip stuff, delete after -->
+### Tec-9
+
+<table width="100%">
+<thead>
+<tr>
+<td width="110" align="center" valign="middle">
+<img src="https://github.com/user-attachments/assets/11183adf-c487-4bf9-ac49-c596e7e64f7a" width="80" alt="Icon">
+</td>
+<td colspan="2" align="left" valign="middle">
+
+<br><b>Tec-9</b>
+
+</br>
+<b>Tier</b>: 1<br>
+"<i>High power, high firerate pistol.</i>"<br>
+<b>[Passive] Auto Trigger<b>: Sets the firing mode to automatic.
+</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="3" align="center">STATISTICS</th>
+</tr>
+<tr>
+<td width="33%"><b>Damage:</b> 25-365</td>
+<td width="33%"><b>Refill Cost:</b> $12</td>
+<td width="33%"><b>Trigger Mode:</b> Full-Automatic</td>
+</tr>
+<tr>
+<td><b>Fire Rate:</b> 500 RPM</td>
+<td><b>Magazine Size:</b> 24</td>
+<td><b>Ammo Capacity:</b> 96</td>
+</tr>
+<tr>
+<td><b>Reload Time:</b> ≈3s</td>
+<td><b>Multishot:</b> 1</td>
+<td><b>Inaccuracy:</b> 2.6</td>
+</tr>
+<tr>
+<td><b>Headshot Multiplier:</b> +50%</td>
+<td><b>Inaccuracy Decay Speed:</b> ≈1s</td>
+<td><b>Focus Time:</b> ≈0s</td>
+</tr>
+</tbody>
+</table>
+
+<!-- Tec-9's page collapse-->
+
+<details>
+<summary><b> Fold/Unfold more about Tec-9 </b></summary>
+
+<table align="right" width="320">
+<thead>
+<tr>
+<th colspan="2" align="center"><h3>Tec-9</h3></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="2" align="center">
+<img src="https://github.com/user-attachments/assets/86d0fbe2-2b11-4182-a928-04d05c22a50a" width="180" alt="Icon">
+</td>
+</tr>
+<tr>
+<td colspan="2" align="left">
+<b>Type</b><br>
+Pistol
+</td>
+</tr>
+<tr>
+<th colspan="2" align="center">STATISTICS</th>
+</tr>
+<tr>
+<td width="50%" align="center"><b>Base Damage</b><br>25</td>
+<td width="50%" align="center"><b>Maximum Mastery Damage</b><br>365</td>
+</tr>
+<tr>
+<td align="center"><b>Headshot Multiplier</b><br>50%≈(+12.5)</td>
+<td align="center"><b>Fire Rate</b><br>500 RPM</td>
+</tr>
+<tr>
+<td align="center"><b>Reload Time</b><br>≈3s</td>
+<td align="center"><b>Magazine Size</b><br>24</td>
+</tr>
+<tr>
+<td align="center"><b>Ammo Capacity</b><br>96</td>
+<td align="center"><b>Multishot</b><br>1</td>
+</tr>
+<tr>
+<td align="center"><b>Inaccuracy</b><br>2.6</td>
+<td align="center"><b>Inaccuracy Decay Speed</b><br>≈1s</td>
+</tr>
+<tr>
+<td align="center"><b>Focus Time</b><br>≈0s</td>
+<td align="center"><b>Trigger Mode</b><br>Full-Automatic</td>
+</tr>
+<tr>
+<td align="center"><b>Bullet Type</b><br>Hitscan</td>
+<td align="center"><b>Base Mastery</b><br>6.8%</td>
+</tr>
+<tr>
+<th colspan="2" align="center">DAMAGE OUTPUTS</th>
+</tr>
+<tr>
+<td align="center" valign="top">
+<b>Total Ammo Damage</b><br>
+• ≈3,000 <sub>(Base)</sub><br>
+• ≈43,800 <sub>(Max)</sub>
+</td>
+<td align="center" valign="top">
+<b>Damage Per Second</b><br>
+• ≈208.33 <sub>(Base)</sub><br>
+• ≈3,041.7<sub>(Max)</sub>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">
+<b>Damage Per Minute</b><br>
+• ≈6,122.5 <sub>(Base)</sub><br>
+• ≈89,388 <sub>(Max)</sub>
+</td>
+<td align="center" valign="top">
+<b>Magazine Damage</b><br>
+• ≈600 <sub>(Base)</sub><br>
+• ≈8,760 <sub>(Max)</sub>
+</td>
+</tr>
+<tr>
+<th colspan="2" align="center">MISCELLANEOUS</th>
+</tr>
+<tr>
+<td colspan="2" align="left">
+<b>Source</b><br>
+<i>Boss Drop</i> — Blueprint: <b>The Prisoner</b> at 57.7% chance
+
+<i>Shop</i></br> — Weapon: 100 perks
+</td>
+</tr>
+<tr>
+<td colspan="2" align="left">
+<b>Trade</b><br>
+1000<b>G</b> (without Premium)
+
+0<b>G</b> (with Premium)</br>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="left">
+<b>Jump to...</b><br>
+<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#navigation">Navigation Menu</a>
+
+<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#pistols">Pistols</a></br>
+</td>
+</tr>
+</tbody>
+</table>
+
+### Overview
+
+The Tec-9 is a fully-automatic pistol that possesses the highest ammo capacity among all pistols in the game. In addition, magazines are cheap for this gun, and its high fire rate for a pistol makes up for its subpar damage, allowing it to shred hordes of weaker _zombies_ in seconds, especially with _modules_ attached.
+
+Nevertheless, its slightly high inaccuracy for a pistol and aggressive recoil, especially when fired continuously, can force players to choose between coming dangerously close to targets in order to guarantee hits or risk missing shots at range. It is still not bad for a starter weapon, but not an ideal choice for fighting the high-level zombies that players will encounter as they progress through the game.
+
+### Obtainability
+The Tec-9 can be obtained in blueprint form by defeating The Prisoner and collecting it from his reward crate at a 57.7% drop chance. It can also be bought in the store for 100 perks.
+
+Blueprint requirements:
+- $400
+- 80 _Metal Scraps_
+
+### Strategy
+
+TBA
+
+### History
+<table width="100%">
+<tbody>
+<tr>
+<td>
+
+* **<u>v2.0.0</u>**
+  * Reworked Tec-9 Animations.
+  * Updated Tec-9 icon.
+* **<u>v1.5.7</u>**
+  * Reworked Tec-9 Model.
+  * Tec-9 Blueprint added to <i>The Prisoner</i>'s reward pool.
+  * Tec-9 Blueprint removed from <i>Fumes</i>' reward pool.
+* **<u>v1.2.9</u>**
+  * Decreased Tec-9 Damage Drop-off from 32 to 16 units.
+* **<u>v1.2.6</u>**
+  * Increased Tec-9 Damage Multiplier from 50% to 60%.
+* **<u>v1.2.2</u>**
+  * Decreased Tec-9 Refill Cost from $15 to $8
+* **<u>v1.1.0</u>**
+  * Tec-9 Blueprint added to <i>Fumes</i>' reward pool.
+  * Tec-9 Blueprint removed from <i>Corrosive</i>'s reward pool.
+* **<u>v1.0 Beta</u>**
+  * Tec-9 reintroduced.
+* **<u>Legacy v2.7.1</u>**
+  * Buffed Ultra Tec-9.
+  * Fixed Tec-9 not being craftable.
+  * Fixed Tec-9 Upgrades not showing up in the Store.
+* **<u>Legacy v2.6.0</u>**
+  * Tec-9 added.
+  * Ultra Tec-9 added.
+
+</details>
+</td>
+</tr>
+</tbody>
+</table>
+
+</details>
+<div align="center">
+</div>
+
+
 <!-- Weapon name box -->
 
 ### Weapon
@@ -146,7 +364,7 @@ Pistol
 <b>Trade</b><br>
 TAXNUM<b>G</b> (without Premium)
 
-TAXNUM<b>G</b> (with Premium) (or TAXNUM<b>G</b> (base tax))</br
+TAXNUM<b>G</b> (with Premium) (or TAXNUM<b>G</b> (base tax))</br>
 </td>
 </tr>
 <tr>
@@ -199,10 +417,7 @@ Recommendation (opt) here
 </table>
 
 </details>
-
 <div align="center">
-
-
 </div>
 
 <!-- Old -->
