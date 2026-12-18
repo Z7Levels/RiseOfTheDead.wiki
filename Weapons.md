@@ -384,8 +384,10 @@ Pistol
 </tr>
 <tr>
 <td colspan="2" align="left">
-<b>Navigation</b><br>
-<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#navigation">Go back up</a>
+<b>Jump to...</b><br>
+<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#navigation">Navigation Menu</a>
+
+<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#pistols">Pistols</a></br>
 </td>
 </tr>
 </tbody>
@@ -476,7 +478,7 @@ It is **not** recommended to use the P250 to defeat strong _Bosses_ and _Surviva
 </td>
 <td colspan="2" align="left" valign="middle">
 
-<br><big>CZ75-Auto</big>
+<br><b>CZ75-Auto</b>
 
 </br>
 <b>Tier</b>: 1<br>
@@ -624,8 +626,10 @@ Pistol
 </tr>
 <tr>
 <td colspan="2" align="left">
-<b>Navigation</b><br>
-<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#navigation">Go back up</a>
+<b>Jump to...</b><br>
+<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#navigation">Navigation Menu</a>
+
+<a href="https://github.com/Z7Levels/RiseOfTheDead/wiki/Weapons#pistols">Pistols</a></br>
 </td>
 </tr>
 </tbody>
@@ -680,7 +684,7 @@ It is **not** recommended to use CZ75-Auto to defeat strong bosses or clear zomb
 * **<u>Legacy v2.6.0</u>**
   * Reworked CZ75-Auto Model and Animations.
 * **<u>Legacy vUnknownu>**
-  *CZ75-Auto added.
+  * CZ75-Auto added.
 
 </details>
 </td>
@@ -689,11 +693,12 @@ It is **not** recommended to use CZ75-Auto to defeat strong bosses or clear zomb
 </table>
 
 </details>
-
 <div align="center">
-
-
 </div>
+
+<!-- tec-9 pistol ehehe -->
+
+tec-9 here
 
 
 ## Shotguns
