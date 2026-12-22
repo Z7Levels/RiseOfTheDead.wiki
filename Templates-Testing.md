@@ -457,7 +457,7 @@ Description
 
 <!-- Contents temp-->
 
-<table width="260">
+<table align="left" width="260">
 <thead>
 <tr>
 <th align="left">☰ Contents</th>
@@ -477,7 +477,19 @@ Description
 </tbody>
 </table>
 
-## Future stuff TBA
+<!-- text after Content test-->
+Pistols are sidearms built for quick follow-up shots and backup damage when your other weapons run out of ammo as pistols are not sufficient enough to be the main damage dealer. Good known for their reliable close-range shots as the further you are away from the target, the exponentially worse your accuracy gets. The rest, however, is mostly mediocre, which is why they suit the very new players.
+
+second paragraph tba
+
+
+<div align="center">
+— — —
+</div>
+
+
+
+## Finish
 
 <!-- 1. NAVIGATION -->
 <table width="100%">
@@ -938,8 +950,7 @@ It is **not** recommended to use CZ75-Auto to defeat strong bosses or clear zomb
 
 
 notes to self:
-- add navigation option in weapon' pages to go back to weapon box 2 (prio)
-- add content navigation for every weapon type
+- add content navigation for every weapon type (prio)
 - add skin icons to weapon page col
 - add items + to main contents
 - weapon type navigation from weap t
