@@ -650,9 +650,10 @@ Blueprint Requirements
 
 ### Strategy
 
-- The CZ75-Auto could be used as an alternative to P250 to when the latter runs out of ammo as it also can be used to dispatch small to medium hordes of low level _zombies_ in close to medium range combat.
-- Due to it's unaccuracy while moving, it's not ideal to use it while running unless shooting in close range. Upgrading your _skill_ "Trained In Arms" will improve the gun's accuracy which will make it easier to use in combat.
-- Not particularly good for hitting small hitboxes such as weak points, with which CZ75-Auto is not recommended for long range combat
+- The CZ75-Auto can be used alongside P250 to have a backup once the latter runs out of ammo as it also can be used to clean small to medium hordes of low level _zombies_ in closer range.
+- Due to it's unaccuracy while moving, it's not ideal to use it while running unless shooting in close range. 
+- Upgrading your _skill_ "Trained In Arms" will improve the gun's accuracy, making it easier to use on practice.
+- CZ75-Auto is not particularly good for hitting small hitboxes like weak points, which is why CZ75-Auto is not recommended for long range combat
 
 It is **not** recommended to use CZ75-Auto to defeat strong bosses or clear zombies in _raids_ and _survivals_ due to it having the lowest base damage among all pistols, short damage drop-off range, low ammo capacity and magazine size. 
 
