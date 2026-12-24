@@ -174,7 +174,8 @@ Blueprint requirements:
 
 ### Strategy
 
-TBA
+- The Tec-9 could be a better choice than CZ75-Auto; Can be used to clear small groups of low level zombies in close to medium range combat.
+- addmore
 
 ### History
 <table width="100%">
@@ -950,7 +951,8 @@ It is **not** recommended to use CZ75-Auto to defeat strong bosses or clear zomb
 
 
 notes to self:
-- add content navigation for every weapon type (prio)
+- terminology box (would be good)
 - add skin icons to weapon page col
 - add items + to main contents
 - weapon type navigation from weap t
+- add content navigation for every weapon type (after weapon types)
